@@ -1,0 +1,22 @@
+name: literature_citation_verification
+title: Literature citation verification
+description: Verify each paper link before sending it, confirming its publication type, DOI and scope match the claim made for it.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-ff1ace08-a060-4d8f-b5bd-0cfeaf9d4cfb
+  - assistant-msg-c333b79a-ab79-49c5-8415-b11e220fd276
+  - assistant-msg-bd1f1d5f-78b5-e27e-3fe3-3681fced83a5
+  - assistant-msg-9a020192-8a61-4f7e-bc10-713dd79330bf
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 day window, if at least one literature link delivery occurs, every cited paper states its verified publication type, DOI and reading scope, with no conference abstract presented as a methods paper and no paper cited for a scope its abstract does not support.
+    window_days: 30
+  needs_review: false
+  rationale: In the 2026-11-17 window the assistant summarized bacterial surface display papers for aaRS evolution and sent links including the Muenster 2016 Autodisplay item as a methods paper, and on 2026-11-18 it corrected that item to a conference abstract with no journal volume, DOI or full text, and corrected the Dawodu 2026 paper to a cyclic peptide ligand screen rather than an aaRS screen. Requiring each link to be opened and its publication type and scope checked before sending would have caught both errors. A skill search found no existing skill covering citation verification. The handoff suppression candidates are loop internal policy scope, the 29 tool failures carry no error detail, and with 7 managed skills there is no consolidation trigger.
+  review_after: 2026-12-18T08:08:31.705742+00:00
+  reviewed_at: 2026-11-18T08:08:31.705742+00:00
+  run_id: sirun_057840c071bc4ce684120eb8cc29e11e

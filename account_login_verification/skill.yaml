@@ -1,0 +1,23 @@
+name: account_login_verification
+title: Account login verification
+description: Pin down the exact product, flow and error before troubleshooting an account login or verification problem.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:0f9e1494-d70c-4e0a-96d7-46b5dcdd03d9
+  - message:assistant-msg-c7e92020-0719-4917-9c3e-2aac4b34d288
+  - message:assistant-msg-2d60c789-5c29-4982-b2b4-2ea6993c1a92
+  - message:assistant-msg-f2b53b52-35fb-415a-94bd-14e187d53fb1
+  - message:assistant-msg-94e0bb4d-5e9e-47ca-893f-9db3e4d34587
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one ambiguous verification page turn in the window asks for a screenshot before naming the step, and no step is diagnosed from a paraphrased status phrase first.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-11-10 the assistant diagnosed an Antigravity Google verification page twice from the paraphrased phrase verification in progress, first as an outbound SMS receipt wait and then as an inbound code wait, and the user corrected each guess before the assistant asked for a screenshot on the third reply. Once the screenshot arrived the reading was correct. The existing skill only lists photographing the screen under Alternatives when the product is still unclear, but the product was clear here and the ambiguity was which page the phrase belonged to, so the rule never triggered. Promoting screenshot-before-diagnosis to a main-section rule addresses that gap. Handoff suppression candidates are loop-internal policy scope, the 18 tool failures carry no error detail, all scheduled jobs succeeded, and with 4 managed skills there is no consolidation trigger.
+  review_after: 2026-12-11T00:14:43.814101+00:00
+  reviewed_at: 2026-11-11T00:14:43.814101+00:00
+  run_id: sirun_039cfa179762440c91806dbf755de1e7

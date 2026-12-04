@@ -1,0 +1,5 @@
+name: "group_meeting_ppt_editing"
+title: "Group meeting PPT editing"
+description: "Edit a PowerPoint deck with native editable graphics, correct video timing and fonts, clean it through LibreOffice, and deliver a new file that opens cleanly in real PowerPoint."
+category: "Work and knowledge"
+include_in_prompt: false

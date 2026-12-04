@@ -1,0 +1,19 @@
+name: bench_stock_recipe_check
+title: Bench stock recipe check
+description: Check a bench stock or reagent recipe by volume, neutralisation and solubility before stating it.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - sirun_1144133668ab4af0a9c25c932728df79
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 day window, at least one bench sheet, stock recipe or PCR program is given and no derived bench figure is stated before its manual or arithmetic check, with no same-conversation correction to a kit amount, a stock volume or neutralisation figure, a primer self-complementarity or hairpin figure, a cycle count or an endpoint temperature.
+    window_days: 30
+  needs_review: false
+  rationale: Superseded by the merged bench_derived_figure_check skill, which preserves this skill's stock recipe checks as its own section. Retire this file so discovery points at the merged skill only.
+  review_after: 2026-12-28T00:20:03.029072+00:00
+  reviewed_at: 2026-11-28T00:20:03.029072+00:00
+  run_id: sirun_0964a159a1cc4db4962a3c3c09d4bbff

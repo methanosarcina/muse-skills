@@ -1,0 +1,23 @@
+name: bench_derived_figure_check
+title: Bench derived figure check
+description: Verify a bench figure from its primary source and arithmetic before stating it, for kit amounts, stock recipes and primer and PCR programs.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - sirun_f929c218c5cf4357b06ca16192073a9f
+  - sirun_1144133668ab4af0a9c25c932728df79
+  - sirun_c3cdfa27667d4fe9aad50dd65f4741f3
+  - message:assistant-msg-6a609096-1004-4b4a-bafe-60a15df24884
+  - 0b13fb3b-4b19-4bd5-8be5-4c172c8b2da6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 day window, at least one bench sheet, stock recipe or PCR program is given and no derived bench figure is stated before its manual or arithmetic check, with no same-conversation correction to a kit amount, a stock volume or neutralisation figure, a primer self-complementarity or hairpin figure, a cycle count or an endpoint temperature.
+    window_days: 30
+  needs_review: false
+  rationale: 'Ten active learned skills trigger consolidation. bench_kit_verification, bench_stock_recipe_check and primer_and_pcr_program_check share one failure mechanism: stating a derived bench figure before computing it from its primary source. The kit skill came from a 2026-11-13 C117 amount and time outside the verified manual range, the stock skill from a 2026-11-26 Z-Lys recipe whose additions summed to 1.4 to 1.5 mL against a 1.0 mL final volume, and the primer skill from a 2026-11-25 Y151 self-complementarity stated as 5 bp and corrected to 0 bp plus touchdown arithmetic that reached only 55.5 C. The merged skill preserves each distinct check as its own method section, so the consolidation loses no check, and it cuts the active learned count from ten to eight. The November 27 BMBC autofluorescence reading and the Telegram seller link correction were handled correctly in session and need no new skill, and the 24 bare tool failures carry no error detail, so no further proposal is made.'
+  review_after: 2026-12-28T00:20:03.029072+00:00
+  reviewed_at: 2026-11-28T00:20:03.029072+00:00
+  run_id: sirun_0964a159a1cc4db4962a3c3c09d4bbff

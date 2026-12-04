@@ -1,0 +1,23 @@
+name: western_blot_gel_quantification
+title: Western blot gel quantification
+description: Quantify western blot bands in ImageJ or Fiji with one consistent Gel Analyzer method and a control check before any pair comparison.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - chunk_handoff:ImageJ/Fiji teaching failure
+  - message:assistant-msg-61062c79
+  - message:assistant-msg-6fe4313d
+  - message:assistant-msg-23633c37
+  - message:assistant-msg-90b82479
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one western blot quantification in the window follows one locked Gel Analyzer method from first lane to last, with vertical lane rectangles and correct inversion, plus a control check before pair comparisons, and no mid-stream switch to a different measurement method.
+    window_days: 30
+  needs_review: false
+  rationale: 'In the 2026-11-02 to 2026-11-03 window the assistant first taught the Gel Analyzer flow, then judged a U-shaped inverted peak as the wrong peak, then switched entirely to direct region measurement, then reverted after the user corrected that the earlier method was not wrong and only inversion was missing, and the user then stalled when Plot Lanes asked for a rectangle because horizontal band boxes had been used in place of vertical lane strips. That is one repeated mechanism in a single quantification task, not a single typo: a mid-stream method switch without diagnosing the single root cause, plus two incompatible ROI geometries used interchangeably. A skill_search for ImageJ Fiji gel densitometry and western blot Gel Analyzer found no existing skill covering this, and the managed presentation skill covers deck delivery only and remains inside its measurement window to 2026-11-26, so it is untouched. The 15 tool failures in chunk 2 carry no error detail, all scheduled jobs in the window succeeded, and the deterministic handoff-suppression candidates are loop-internal policy scope, so no other proposal is made. This skill locks one method, fixes the vertical lane geometry and inversion check, and orders the control check before pair comparisons, which is exactly the sequence that broke down.'
+  review_after: 2026-12-03T08:15:06.250126+00:00
+  reviewed_at: 2026-11-03T08:15:06.250126+00:00
+  run_id: sirun_e4b4045f48704585a5d7a1c607dffc5b

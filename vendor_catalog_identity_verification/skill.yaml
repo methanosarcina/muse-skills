@@ -1,0 +1,25 @@
+name: vendor_catalog_identity_verification
+title: Vendor catalog identity verification
+description: Verify a strain, organism, reagent or product identity on the official vendor site before recommending its catalog number, price or culture conditions.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-faf7df76
+  - assistant-msg-29636bbd
+  - message:59f566e4
+  - message:d9245eff
+  - assistant-msg-915f31b6
+  - assistant-msg-703d0055
+  - assistant-msg-e90d6c2f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 day window, if at least one strain, organism, reagent or product recommendation occurs, every such recommendation states identity, price and conditions checked on the official vendor site, with no recommendation carried from a patent or secondary source alone, and any correction names the wrong item and the correct item plainly.
+    window_days: 30
+  needs_review: false
+  rationale: 'In the 2026-11-17 window the assistant recommended BNCC102589 as Micrococcus luteus from patent CN113929221A (assistant-msg-faf7df76, assistant-msg-29636bbd), and corrected it only after the user asked about BNCC245563 (message:59f566e4): at 02:14:38Z the assistant reported the BNCC official site now lists BNCC102589 as Kocuria rhizophila and that BNCC245563 is the correct Micrococcus luteus at $215, TSA, 30C for 18 to 24h, safety level 1 (assistant-msg-703d0055). The same check worked when applied: the assistant correctly identified ATCC11454 as Lactococcus lactis (assistant-msg-915f31b6). A skill_search for vendor strain catalog verification found no existing skill covering this, and a read of bench_kit_verification confirmed it is scoped to kit manuals and bench volumes, not to vendor catalog identity. The failure mechanism is trusting a secondary source for identity without an official site check, and the cost of the error is a wrong organism at the wrong safety level. This narrow skill closes that mechanism without touching the kit, sequencing, deck or form skills, all of which remain inside their measurement windows.'
+  review_after: 2026-12-17T08:17:11.589763+00:00
+  reviewed_at: 2026-11-17T08:17:11.589763+00:00
+  run_id: sirun_c8e978e1e5304ebba6c62d9976f36d2a

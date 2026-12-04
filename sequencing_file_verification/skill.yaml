@@ -1,0 +1,25 @@
+name: sequencing_file_verification
+title: Sequencing file verification
+description: Verify a sequencing vendor deliverable from its file contents before you claim Sanger validation, coverage or a plasmid edit.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-87578e2c
+  - assistant-msg-a7a9c26a
+  - assistant-msg-d5b5b95b
+  - assistant-msg-3f30f585
+  - message:35dea56d
+  - assistant-msg-d2069003
+  - assistant-msg-dc455df2
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one sequencing deliverable is checked in the window and no validation claim rests on file presence alone, no coverage is quoted from total bases without aligned reads, and any synthetic .ab1 file is identified before a Sanger claim, with the checks stated in the delivery.
+    window_days: 30
+  rationale: In the 2026-11-11 window the assistant claimed Sanger validation of 800 nt with zero mismatches from the presence of .ab1 files and quoted 66x coverage from total delivered bases, and the user had to press that the vendor said no Sanger validation was run. Checking the files showed the .ab1 files were synthetic with peak spacing exactly 13.00 and quality values all Q50, and the true nanopore case was 85 aligned reads at 24 to 39x and 99.8 percent identity with 54 reads from another source, while the re-sent zip held three more synthetic .ab1 files at 2500, 2500 and 1575 nt. No existing skill covers sequencing file verification, and a skill search for Sanger, nanopore and plasmid verification found only the bench kit, western blot and presentation verification skills. The scanned-form v1 to v7 corrections were not proposed as an update because the existing scanned_form_fill skill already covers measuring the arch, centring in the column, measuring ink and digits separately, shear not stretch and PDF title, and v7 still awaits the user verdict while the skill is inside its measurement window to 2026-12-11. The primer order append was a single slip already corrected in session and not a distinct reusable method, and the party心得 corrections were user-driven specification rather than a system failure.
+  needs_review: false
+  review_after: 2026-12-12T08:22:04.674385+00:00
+  reviewed_at: 2026-11-12T08:22:04.674385+00:00
+  run_id: sirun_ad08e4d65f674f8483ab8d21f54fd271

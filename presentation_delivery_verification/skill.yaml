@@ -1,0 +1,22 @@
+name: presentation_delivery_verification
+title: Presentation delivery verification
+description: Verify a repeatedly edited deck before delivery so each media item, page and file opens as intended.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-ccc5e413
+  - message:assistant-msg-fc15f163
+  - message:assistant-msg-da9b9758
+  - message:assistant-msg-1e868597
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one deck is delivered in the 30-day window straight from python-pptx with effectStyleLst verified intact and every number checked against its source, and no post-delivery correction to a number, a deck version, or a style choice.
+    window_days: 30
+  needs_review: false
+  rationale: 'The managed verification skill still instructs a LibreOffice pptx resave and delivery of the resaved copy, but the window proved that conversion empties every theme effectStyleLst (33 outerShdw to 0 on one deck, assistant-msg-ccc5e413), flattening one deck and forcing a rebuild from an earlier version (assistant-msg-fc15f163). The same window showed wrong numbers, a deck rebuilt from a voided version, and an unselected style option promoted to mandatory, all caught only after delivery (assistant-msg-da9b9758, assistant-msg-1e868597). This proposal is one half of a single mechanism applied to two files: this file and group_meeting_ppt_editing, which the verifier flagged as directly contradicting it, are corrected together in this batch so no contradictory LibreOffice instruction remains. The deterministic handoff-suppression candidates are loop-internal policy scope, the 44 bare tool failures carry no error detail, all scheduled jobs succeeded, and the other managed skills are inside their measurement windows, so no further proposal is made.'
+  review_after: 2026-12-15T00:20:41.104835+00:00
+  reviewed_at: 2026-11-15T00:20:41.104835+00:00
+  run_id: sirun_011b934d6ab8432d9bdce240d76f3abd

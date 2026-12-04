@@ -1,0 +1,26 @@
+name: scanned_form_fill
+title: Scanned form fill
+description: Fill blanks on a scanned form so the added text matches the original ink, line and tilt, and verify each version before delivery.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-965ceda9-afd1-433d-bf56-b7953c871c15
+  - message:2bbb8acc-7654-401b-a243-6e7558a33443
+  - message:46f3d0ad-2b1e-4385-b4de-7c5be9fd699e
+  - message:assistant-msg-bf01b6b8-8241-4b04-944a-119f760a47f8
+  - message:assistant-msg-93651b85-4033-4504-85c3-29d56abc503f
+  - message:assistant-msg-7da052fd-cb83-485d-8cb7-a4ba94ea6387
+  - message:3d0c3000-ff96-417f-9710-5f18f221f31c
+  - message:b19a3b87-c727-43f2-b40a-1661753e7182
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one scanned-form fill is delivered in the window and no version is corrected by the user for overlay misalignment, font identity, stretch instead of shear, clean vector text, or PDF internal title, with the measurements stated in the delivery.
+    window_days: 30
+  needs_review: false
+  rationale: 'In the 2026-11-11 window the assistant filled one scanned form through versions v1 to v6 and was corrected line by line: clean vector text, text not following the arched ruled line, a 1.07 vertical stretch, a switch to FangSong later retracted to Song, a misaligned overlay that compared the wrong glyphs, shear only confirmed at v5, separate ink and digit corrections, and a PDF internal Title that still showed the old name in every version. The pattern was asserting a measured fix and then being disproved, with verification happening only after delivery. No existing skill covers this method: the documents skill is generic about reading and revising documents, presentation_delivery_verification covers decks only, and MEMORY.md records the user preferences as facts rather than a reusable measure then verify method. The new skill teaches measuring the original, following the ruled line, correcting tilt with shear not stretch, rasterising the fill, and verifying overlay, font and PDF title before each delivery. The single Tsingke false 404 in the window was self-corrected and is not proposed separately, the 24 bare tool failures carry no error detail, and the four managed skills are inside their measurement windows, so no other proposal is made.'
+  review_after: 2026-12-11T08:06:24.198247+00:00
+  reviewed_at: 2026-11-11T08:06:24.198247+00:00
+  run_id: sirun_97dc4ed3d3c1456fbba385e8232ac206

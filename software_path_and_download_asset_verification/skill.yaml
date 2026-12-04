@@ -1,0 +1,22 @@
+name: software_path_and_download_asset_verification
+title: Software path and download asset verification
+description: Verify a local install path and a release asset name against the official source before you state them in software setup instructions.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-a0537555-9586-1530-d869-d9fab9a0b3be
+  - assistant-msg-51b759bc-c638-4fe0-bc43-b2a4e4b154a2
+  - message:96324465-4ea5-4ac6-970d-4696f51a047e
+  - message:7b2bc986-5f07-4567-9b24-eeedc0d027ba
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 day window, if at least one software install or download instruction occurs, every stated local path and release asset name is verified against the official release list or the app itself or labelled unconfirmed with the check the user should run, and no same conversation correction to a path, a folder, or an asset name occurs.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-11-28 the assistant told the user to install the mihomo kernel into the Verge install resources folder and quoted an asset filename built from a version number, then self-corrected at 15:17:28Z that the managed kernel is verge-mihomo under the Verge Rev app data folder and that the asset name must be picked from the release asset list. This is the check-before-stating mechanism in a new domain. A skill search for verifying a file path, a release asset name, and a software path found no covering skill, and a read of bench_derived_figure_check confirmed it is scoped to kit amounts, stock recipes, and primer and PCR programs. The deck QA fail then pass, the BMBC autofluorescence reading, and the sequencing verdict were all handled by existing skills or correctly in session, the 26 tool failures in chunk 2 carry no error detail, and with 8 active learned skills there is no consolidation trigger, so no further proposal is made.
+  review_after: 2026-12-29T01:14:47.312582+00:00
+  reviewed_at: 2026-11-29T01:14:47.312582+00:00
+  run_id: sirun_fbc45c3e18f34ad9863364a3d311293e

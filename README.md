@@ -2,11 +2,12 @@
 
 Custom skills built for one Muse instance, shared for other Muse instances to install. Each folder is one skill: a `SKILL.md` playbook (plus `skill.yaml`, scripts and references where applicable).
 
-## Skills in this repo (16)
+## Skills in this repo (17)
 
 | Skill | What it does |
 |---|---|
 | `academic-ppt-studio` | End-to-end academic presentation building with a zero-trust QA workflow (multi-agent pipeline, native python-pptx output, PDF preview) |
+| `figure_centred_mindmap` | Build a figure-centred mind map of a paper: every figure with its screenshot, element-by-element interpretation and abbreviations, full SI coverage, one methodology card per characterisation method, and critical reading |
 | `ppt_deck_building` | PPT deck building |
 | `group_meeting_ppt_editing` | Edit a group-meeting PowerPoint deck with native editable graphics |
 | `account_login_verification` | Pin down the exact product, flow and error before troubleshooting an account login or verification problem |

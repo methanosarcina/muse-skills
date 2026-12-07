@@ -1,0 +1,5 @@
+name: "figure_centred_mindmap"
+title: "Figure-centred mind map"
+description: "Build a figure-centred mind map of a paper: every figure with its screenshot, element-by-element interpretation and abbreviations, full SI coverage, one methodology card per characterisation method, and critical reading."
+category: "Work and knowledge"
+include_in_prompt: false
